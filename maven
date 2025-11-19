@@ -1,13 +1,35 @@
-sudo apt install maven
-mvn -version
+//open any terminal
+1) mvn -version 
+//if not install then
+2) sudo apt install maven
 
-mvn archetype:generate -DgroupId=com.example -DartifactId=myapp -DinteractiveMode=false
-cd myapp
-sudo snap install tree
-tree
-mvn compile
-mvn exec:java//optional
-mvn package
+//create folder maven1 in exam folder .now open terminal from maven1
+1)mvn archetype:generate -DgroupId=com.example -DartifactId=myapp -DinteractiveMode=false
+//Creates a new Maven project using the default quickstart template.
+groupId → base package name
+artifactId → project folder name
+interactiveMode=false → skips questions, creates project automatically
+
+2)cd myapp
+sudo snap install tree//optional if not install
+
+3)tree
+
+//first add properties and goal build in pom.xml and save
+4)mvn compile
+//Compiles your Java source code from src/main/java and stores .class files in target/classes.
+If there are errors, Maven shows them here.
+
+//optional mvn exec:java
+
+5)mvn package
+//Packages the project into a .jar file.
+Steps it performs:
+validate
+compile
+test
+package → creates JAR
+// jar file is created
 java -jar target/myapp-1.0-SNAPSHOT.jar
 
 
