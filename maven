@@ -32,6 +32,23 @@ package → creates JAR
 // jar file is created
 java -jar target/myapp-1.0-SNAPSHOT.jar
 
+**docker
+create folder myapp open terminal from it then 
+1) touch index.html //add html code
+2) touch Dockerfile 
+//now add this in Dockerfile
+3) FROM httpd:2.4  //This tells Docker to use the official Apache HTTP Server image (version 2.4) 
+                      as the base for your new image.
+COPY index.html /usr/local/apache2/htdocs/   
+//This copies your index.html file (from your project folder) into the container.
+/usr/local/apache2/htdocs/ is the default directory where Apache stores web pages
+
+4) sudo docker build -t myapp .   //This command reads your Dockerfile → builds an image → names it myapp.
+5) sudo docker run -p 8080:80 -d myapp  //Runs your Apache container and makes your website available
+                                                                            at:http://localhost:8080
+
+
+
 
 
 
