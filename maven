@@ -1,3 +1,6 @@
+sudo apt install maven
+mvn -version
+
 mvn archetype:generate -DgroupId=com.example -DartifactId=myapp -DinteractiveMode=false
 cd myapp
 sudo snap install tree
