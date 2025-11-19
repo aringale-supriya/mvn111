@@ -1,0 +1,12 @@
+mvn archetype:generate -DgroupId=com.example -DartifactId=myapp -DinteractiveMode=false
+cd myapp
+sudo snap install tree
+tree
+mvn compile
+mvn exec:java//optional
+mvn package
+java -jar target/myapp-1.0-SNAPSHOT.jar
+
+
+
+
